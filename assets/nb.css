@@ -413,3 +413,5 @@ section{padding:clamp(60px,7vw,100px) 0}
 .supply li:not(:has(img))>svg{justify-self:start}
 
 .smsnote{font-size:.84rem;color:var(--muted);line-height:1.45;margin:0}.consent.sms span{flex:1}
+
+.supply .pick{display:flex;flex-direction:column;gap:8px}.supply .pick .btn{white-space:nowrap;justify-content:center}@media (max-width:600px){.supply .pick{grid-column:2/4;flex-direction:row;flex-wrap:wrap}}
