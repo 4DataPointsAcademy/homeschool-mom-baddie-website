@@ -1,0 +1,18 @@
+/* 4DPA polish layer: shared finishing details for every public page */
+/* Button labels stay on one line; long ones shrink a little on small phones instead of wrapping */
+a.btn,.btn{white-space:nowrap}
+@media (max-width:430px){a.btn,.btn{font-size:clamp(.8rem,3.55vw,.98rem);padding-left:clamp(.85em,3.6vw,1.5em);padding-right:clamp(.85em,3.6vw,1.5em)}}
+/* Quote marks hang outside the text edge */
+blockquote,.quote{hanging-punctuation:first allow-end}
+.hq{display:inline-block;margin-left:-.44em}
+/* Keyboard focus is always visible */
+:focus-visible{outline:2px solid var(--gold,#C6A66B);outline-offset:3px}
+/* Micro-interactions */
+.ar{display:inline-block;transition:transform .22s cubic-bezier(.2,.8,.2,1)}
+a:hover .ar,a:focus-visible .ar,button:hover .ar{transform:translateX(4px)}
+p a:not(.btn),li a:not(.btn){text-underline-offset:.18em;text-decoration-thickness:1px;transition:text-underline-offset .2s ease,text-decoration-thickness .2s ease}
+p a:not(.btn):hover,li a:not(.btn):hover{text-underline-offset:.3em;text-decoration-thickness:2px}
+.tilt-on{transition:transform .25s cubic-bezier(.2,.8,.2,1)!important;will-change:transform}
+@media (prefers-reduced-motion:reduce){.ar,.tilt-on,p a,li a{transition:none!important}a:hover .ar{transform:none}}
+
+.supply .soon{font-weight:600;font-size:14px;color:#5b4a75;white-space:nowrap}
